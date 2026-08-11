@@ -10,9 +10,9 @@ integer(5)
 
 # seq() function
 seq(1, 5)
-seq (2004, 2024, by = 2)
+seq(2004, 2024, by = 2)
 
-# c () "combine" 
+# c () "combine"
 c(1L, 2L, -1L)
 
 # Sampling random numbers from a distribution
@@ -73,3 +73,18 @@ all(3:6 > 2)
 
 5:10 > 7
 any(5:10 > 7)
+
+# Checking code sleuthing worksheet from day 1
+16^.5
+16 %% (1:5)
+16 %/% (1:5)
+1:3 * 2^2
+10^(0:2)
+10^0:2
+mean(1:3)^2
+length(1:3^2)
+sum((1:3)^2)
+nearshore_ecosystems <- c("coral reef", "kelp forest", "mussel bed")
+paste(substr(nearshore_ecosystems, start = 1, stop = 2), collapse = "-")
+nchar(nearshore_ecosystems)
+length(nearshore_ecosystems)
